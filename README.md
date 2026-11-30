@@ -109,7 +109,7 @@ It has some [builtin plugins](https://neovim.io/doc/user/plugins.html#plugins) a
 
 **(requires Neovim 0.5)**
 
-- [crossly-dev/crossly.nvim](https://github.com/crossly-dev/crossly.nvim) - Offline JSON schemas for `jsonls`, "did you mean" code actions, schema docs and snippets for [Crossly](https://crossly.net) automation recipes and workflow files.
+- [crossly-dev/crossly.nvim](https://github.com/crossly-dev/crossly.nvim) - Offline JSON schemas, did-you-mean code actions, docs and snippets for Crossly automation recipes and workflow files.
 - [batoaqaa/nvim-pio](https://github.com/batoaqaa/nvim-pio) - Asynchronous, zero-hardcoding bridge between PlatformIO and the `clangd` LSP.
 - [romus204/referencer.nvim](https://github.com/romus204/referencer.nvim) - Lightweight, asynchronous that uses the LSP to show references to functions, methods, types and other.
 - [Dan7h3x/signup.nvim](https://github.com/Dan7h3x/signup.nvim) - a little smart `lsp_signature` helper with awesome features.
