@@ -272,7 +272,7 @@ It has some [builtin plugins](https://neovim.io/doc/user/plugins.html#plugins) a
 - [CopilotC-Nvim/CopilotChat.nvim](https://github.com/CopilotC-Nvim/CopilotChat.nvim) - A chat interface for GitHub Copilot that allows you to directly ask and receive answers to coding-related questions.
 - [tzachar/cmp-ai](https://github.com/tzachar/cmp-ai) - This is a general purpose AI source for nvim-cmp, easily adapted to any REST API supporting remote code completion.
 - [milanglacier/minuet-ai.nvim](https://github.com/milanglacier/minuet-ai.nvim) - Minuet offers code completion from LLM providers including OpenAI (compatible), Gemini, Claude, Ollama, Deepseek and more providers, with support for nvim-cmp, blink.cmp and virtual-text frontend.
-- [pyman666/agent-buffer.nvim](https://github.com/pyman666/agent-buffer.nvim) - Run CLI coding agents such as Claude Code, Codex, OpenCode, and pi as native terminal buffers. Agent-agnostic with built-in profiles, Buffer/Window/Tab left to native editor mechanisms, and file auto-refresh when the agent edits.
+- [pyman666/agent-buffer.nvim](https://github.com/pyman666/agent-buffer.nvim) - Run any CLI coding agent (Claude Code, Codex, OpenCode, pi) as a native Neovim terminal buffer. Agent-agnostic with built-in profiles, zero dependencies, buffer/window/tab handled by native Neovim.
 - [yetone/avante.nvim](https://github.com/yetone/avante.nvim) - Chat with your code as if you are in Cursor AI IDE.
 - [Kurama622/llm.nvim](https://github.com/Kurama622/llm.nvim) - Free large language model (LLM) support, provides commands to interact with LLM.
 - [3v0k4/exit.nvim](https://github.com/3v0k4/exit.nvim) - Prompt LLMs (large language models) to write Vim commands.
