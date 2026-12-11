@@ -1906,7 +1906,7 @@ then it is not supported:
 - [sontungexpt/stinvim](https://github.com/sontungexpt/stinvim) - Configuration for Full-Stack developers.
 - [Abstract-IDE/Abstract](https://github.com/Abstract-IDE/Abstract) - Configuration to achieve the power of Modern IDE.
 - [CosmicNvim/CosmicNvim](https://github.com/CosmicNvim/CosmicNvim) - CosmicNvim is a lightweight and opinionated config for web development, specifically designed to provide a COSMIC programming experience.
-- [artart222/CodeArt](https://github.com/artart222/CodeArt) - A complete IDE setup in Lua with 29 language packs (servers, formatter, debugger, tests), a setup wizard, a settings folder that updates never touch, and an update command with rollback.
+- [artart222/CodeArt](https://github.com/artart222/CodeArt) - A batteries-included IDE with language packs, a setup wizard, and rollbackable updates.
 - [LazyVim/LazyVim](https://github.com/LazyVim/LazyVim) - Full-fledged IDE powered by **lazy.nvim** to make it easy to customize and extend your config.
 - [legobeat/l7-devenv](https://github.com/legobeat/l7-devenv) - Security-focused IDE with a hackable (in the right way) framework based on Neovim and shell.
 - [crispybaccoon/chaivim](https://github.com/crispybaccoon/chaivim) - Easily configurable distro with solid defaults and a cozy editor experience.
