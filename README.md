@@ -1322,6 +1322,7 @@ then it is not supported:
 - [pewpewnor/dove.nvim](https://github.com/pewpewnor/dove.nvim) - Define and execute arbitrary shell commands or Lua code on the fly for file, project, or global contexts.
 - [trimclain/builder.nvim](https://github.com/trimclain/builder.nvim) - Build and run files with configurable commands and output in split or floating windows, inspired by Sublime Text's build system.
 - [cxwx/rslime.nvim](https://github.com/cxwx/rslime.nvim) - Slime-style REPL for the CERN ROOT C++ interpreter (Cling); send `// %%` cells to `root -l`, with kernel restart, `.undo`, and `THttpServer` inspection.
+- [GeorgeKiritsis/folio.nvim](https://github.com/GeorgeKiritsis/folio.nvim) - Edit Jupyter notebooks with real Vim motions and run cells on a Jupyter kernel, with inline outputs, tables and plots drawn in braille or as real images.
 <!--lint disable double-link -->
 [**⬆ back to top**](#contents)
 <!--lint enable double-link -->
