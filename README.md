@@ -304,6 +304,7 @@ It has some [builtin plugins](https://neovim.io/doc/user/plugins.html#plugins) a
 - [~foosoft/boomer.nvim](https://git.sr.ht/~foosoft/boomer.nvim) - Minimalist agent chat buffer for Codex and ACP agents such as Copilot CLI, Gemini CLI, and Claude Agent.
 - [therestlesscat/agent-review.nvim](https://github.com/therestlesscat/agent-review.nvim) - PR-style code reviews for AI coding agents with side-by-side diffs, inline comments, and interactive review discussions.
 - [MikeClintonAI/zeroshot.nvim](https://github.com/MikeClintonAI/zeroshot.nvim) - Rewrite visual selections in place using 996 tone and style presets (ZeroShot writing lenses) via Telescope, `fzf-lua`, or `vim.ui.select`, with optional local Ollama support.
+- [mathiasbrito/aineo](https://github.com/mathiasbrito/aineo) - Workspace around the Claude Code CLI, with a draft buffer for prompts, an agent report, a changes pane with diffs, an explorer marking the files Claude touched, a run pane it can read, and a tab per parallel session.
 <!--lint disable double-link -->
 [**⬆ back to top**](#contents)
 <!--lint enable double-link -->
