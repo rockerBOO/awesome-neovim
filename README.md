@@ -1169,6 +1169,7 @@ then it is not supported:
 - [emmanueltouzery/decisive.nvim](https://github.com/emmanueltouzery/decisive.nvim) - View and edit CSV files with ease and speed.
 - [hat0uma/csvview.nvim](https://github.com/hat0uma/csvview.nvim) - An asynchronous CSV/TSV table viewer with real-time updates, configurable comments and delimiters, and multiple display modes.
 - [ga2631/csvsql.nvim](https://github.com/ga2631/csvsql.nvim) - Read-only, live-updating CSV/TSV table viewer with full SQL querying powered by DuckDB.
+- [wumuzi918-del/csv-ocr-audit.nvim](https://github.com/wumuzi918-del/csv-ocr-audit.nvim) - Deterministic CSV auditor publishing inline diagnostics for post-OCR financial and billing spreadsheets.
 <!--lint disable double-link -->
 [**⬆ back to top**](#contents)
 <!--lint enable double-link -->
