@@ -39,38 +39,38 @@ def divide_sections(data: str) -> list[str]:
     section: str = ""
     is_sortable: bool = False
     for i, value in enumerate(split_data):
-        if not is_sortable:
-            if re.match(r"^###*\s(?!Contents)", value):
-                is_sortable = True
-            else:
-                continue
+        if not is_sortable and re.match(r"^###*\s(?!Contents)", value):
+            is_sortable = True
+        elif not is_sortable:
+            continue
 
         # The following assumes `is_sortable` to be `True`
         if re.match(r"^##\s[a-zA-Z0-9\s\-_\!\+\[\]\(\)\{\}]+", value):
             section = value
             result[section] = {}
-        elif section != "":
-            if re.match(r"^\s*-\s\[.*/.*\]\(.*\)\s-\s", value):
-                key = (
-                    value.lstrip(" ")
-                    .lstrip("-")
-                    .lstrip(" ")
-                    .split(" ")[0]
-                    .split("/")[1]
-                    .split("]")[0]
-                    .lstrip("[")
-                )
-                result[section][key] = (i, value)
-            elif re.match(r"^\s*-\s\[.*\]\(.*\)\s-\s", value):
-                key = (
-                    value.lstrip(" ")
-                    .lstrip("-")
-                    .lstrip(" ")
-                    .split(" ")[0]
-                    .split("]")[0]
-                    .lstrip("[")
-                )
-                result[section][key] = (i, value)
+        elif section == "":
+            continue
+        elif re.match(r"^\s*-\s\[.*/.*\]\(.*\)\s-\s", value):
+            key = (
+                value.lstrip(" ")
+                .lstrip("-")
+                .lstrip(" ")
+                .split(" ")[0]
+                .split("/")[1]
+                .split("]")[0]
+                .lstrip("[")
+            )
+            result[section][key] = (i, value)
+        elif re.match(r"^\s*-\s\[.*\]\(.*\)\s-\s", value):
+            key = (
+                value.lstrip(" ")
+                .lstrip("-")
+                .lstrip(" ")
+                .split(" ")[0]
+                .split("]")[0]
+                .lstrip("[")
+            )
+            result[section][key] = (i, value)
 
     for k1 in result.keys():
         keys: list[str] = list(result[k1].keys())
@@ -83,7 +83,6 @@ def divide_sections(data: str) -> list[str]:
         for k2 in keys:
             for line in linenrs:
                 if re.search(k2, line[1]):
-                    print((linenrs[j][0], line[1]))
                     result[k1][k2] = (linenrs[j][0], line[1])
                     break
 
