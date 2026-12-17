@@ -14,6 +14,8 @@ venv
 .venv
 requirements.txt
 uv.lock
+.mypy_cache/
+.ropeproject/
 
 # Useless Files
 *.bak
