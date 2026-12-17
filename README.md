@@ -437,7 +437,7 @@ It has some [builtin plugins](https://neovim.io/doc/user/plugins.html#plugins) a
 - [ywsrock/nvim-md-preview](https://github.com/ywsrock/nvim-md-preview) - Markdown preview in your browser with two-way cursor sync, Mermaid and KaTeX support, and PDF/DOCX/HTML/EPUB export.
 - [Kepler2024/iterm-preview.nvim](https://github.com/Kepler2024/iterm-preview.nvim) - Route `markdown-preview.nvim` live previews into an iTerm2 browser split pane instead of an external browser window, with scroll sync.
 - [ice345/markdown-table-wrap.nvim](https://github.com/ice345/markdown-table-wrap.nvim) - Render wide Markdown tables with wrapped cells in full-document, inline, or floating views, without rewriting the source.
-- [WINSDK/leaf-md.nvim](https://github.com/WINSDK/leaf-md.nvim) - Terminal Markdown reader in the style of [leaf](https://github.com/DeepanshuMishraa/leaf), with block-letter headings, math formulas, Mermaid diagrams and images through the kitty graphics protocol.
+- [WINSDK/leaf-md.nvim](https://github.com/WINSDK/leaf-md.nvim) - Terminal Markdown reader following the style from `leaf`, with block-letter headings, math formulas, Mermaid diagrams, and images through the kitty graphics protocol.
 <!--lint disable double-link -->
 [**⬆ back to top**](#contents)
 <!--lint enable double-link -->
