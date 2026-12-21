@@ -1651,6 +1651,7 @@ then it is not supported:
 - [yaocccc/visual-multi.nvim](https://github.com/yaocccc/visual-multi.nvim) - A fast, core-focused multi-cursor plugin written in Lua with Normal, Insert, and Extend modes.
 - [iago-lito/lastput.nvim](https://codeberg.org/iago-lito/lastput.nvim) - One mapping to (re)select the last piece of text you've pasted.
 - [LongYinStudio/suda.nvim](https://github.com/LongYinStudio/suda.nvim) - Transparent, "sudo-like" privilege elevation without virtual URI hacks.
+- [neur1n/mcursor.nvim](https://github.com/neur1n/mcursor.nvim) - Extend native multicursor editing with commands to mark or skip search matches.
 
 ### Comment
 
