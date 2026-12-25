@@ -1169,6 +1169,7 @@ then it is not supported:
 - [alexcloudstar/cheatsheet.nvim](https://github.com/alexcloudstar/cheatsheet.nvim) - Telescope cheatsheet for your keybindings; look up a key by task or keyword and add your own keys.
 - [leblocks/treetags.nvim](https://github.com/leblocks/treetags.nvim) - Fast, Tree-sitter-based code tags and symbol navigation.
 - [tariksucu/converter-studio.nvim](https://github.com/tariksucu/converter-studio.nvim) - Convert the current file to another format with your locally installed tools or through the Converter Studio desktop app or cloud.
+- [UniRate-API/unirate.nvim](https://github.com/UniRate-API/unirate.nvim) - Convert currencies and look up live exchange rates, or replace the number under the cursor with its converted amount, using the [UniRate API](https://unirateapi.com).
 
 ### CSV Files
 
