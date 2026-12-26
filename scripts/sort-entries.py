@@ -45,7 +45,7 @@ def divide_sections(data: str) -> list[str]:
             continue
 
         # The following assumes `is_sortable` to be `True`
-        if re.match(r"^##\s[a-zA-Z0-9\s\-_\!\+\[\]\(\)\{\}]+", value):
+        if re.match(r"^###*\s[a-zA-Z0-9\s\-_\!\+\[\]\(\)\{\}]+", value):
             section = value
             result[section] = {}
         elif section == "":
