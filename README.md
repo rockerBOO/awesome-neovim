@@ -1450,6 +1450,7 @@ then it is not supported:
 - [mm4cN/nvim-gitlab](https://github.com/mm4cN/nvim-gitlab) - GitLab CI/CD integration for browsing and running pipelines, inspecting jobs and logs, retrying jobs, and downloading artifacts.
 - [ryutaro-asada/partial-diff.nvim](https://github.com/ryutaro-asada/partial-diff.nvim) - Compare any two selected regions of code with character-level diff highlighting powered by VSCode's diff algorithm.
 - [gautambatra/perforated.nvim](https://github.com/gautambatra/perforated.nvim) - Perforce integration that provides most `p4` actions and `P4V`-like features such as diffing and time-lapse views.
+- [mudiadamz/git-monitor.nvim](https://github.com/mudiadamz/git-monitor.nvim) - Floating panel showing the branch, ahead/behind counts and uncommitted changes of a parent Git repository and the ones nested in it, with fetch, pull, push and checkout.
 
 ### GitHub
 
