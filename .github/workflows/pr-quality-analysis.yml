@@ -78,14 +78,14 @@ jobs:
             # Extract priority PRs
             if grep -q "🚨 PRIORITY:" quality_output.txt; then
               echo -e "#### 🚨 Priority PRs (Updated After Review):\n" >> quality_report.md
-              grep -A 10 "🚨 PRIORITY:" quality_output.txt | grep "=== Priority README Review for PR" | sed 's/=== Priority README Review for PR /- PR /' >> quality_report.md
+              sed -nE 's/^=== Priority README Review for PR ([0-9]+) ===$/- PR \1/p' quality_output.txt >> quality_report.md
               echo "" >> quality_report.md
             fi
 
             # Extract PRs needing review
             if grep -q "📋 Processing PRs needing initial review" quality_output.txt; then
               echo -e "#### 📋 PRs Needing Initial Review:\n" >> quality_report.md
-              grep -A 10 "📋 Processing PRs needing initial review" quality_output.txt | grep "=== README Review for PR" | sed 's/=== README Review for PR /- PR /' >> quality_report.md
+              sed -nE 's/^=== README Review for PR ([0-9]+) ===$/- PR \1/p' quality_output.txt >> quality_report.md
               echo "" >> quality_report.md
             fi
 
