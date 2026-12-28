@@ -1784,6 +1784,9 @@ then it is not supported:
 - [azratul/live-share.nvim](https://github.com/azratul/live-share.nvim) - Provides remote collaboration capabilities from anywhere, making it ideal for pair-programming scenarios.
 - [bradley101/nvim-remote-ssh](https://github.com/bradley101/nvim-remote-ssh) - Work on a remote machine, similar to VSCode's "Remote-SSH" plugin.
 <!--lint disable double-link -->
+- [digi-lab-io/neovim-coder](https://github.com/digi-lab-io/neovim-coder) - Open a [Coder](https://coder.com) workspace: downloads the CLI, starts the workspace, and registers it as an SSH host.
+<!--lint enable double-link -->
+<!--lint disable double-link -->
 [**⬆ back to top**](#contents)
 <!--lint enable double-link -->
 
