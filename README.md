@@ -2046,6 +2046,7 @@ Have a problem a plugin can solve? Add it to the [nvim-lua wishlist](https://git
 - [Neovim Cheatsheet](https://neovimcheatsheet.com) - Searchable, interactive cheatsheet with per-keypress search, remappable keybindings, and JSON import/export.
 - [nvim-edu](https://s3onghyun.github.io/nvim-edu/) - Interactive browser trainer for Vim motions and tmux keys with goal-state levels, drills and a daily challenge, verified against headless Neovim.
 - [editortheme/editorthemes.com](https://editorthemes.com/editors/neovim) - Directory for various colorschemes, with live previews and install snippets.
+- [Vi-monkey](https://vimonkey.app) - Beginner lessons and exercises for Vim, LazyVim and tmux keys, with the real LazyVim running in the browser.
 <!--lint disable double-link -->
 [**⬆ back to top**](#contents)
 <!--lint enable double-link -->
