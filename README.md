@@ -1340,6 +1340,7 @@ then it is not supported:
 - [cxwx/rslime.nvim](https://github.com/cxwx/rslime.nvim) - Slime-style REPL for the CERN ROOT C++ interpreter (Cling); send `// %%` cells to `root -l`, with kernel restart, `.undo`, and `THttpServer` inspection.
 - [GeorgeKiritsis/folio.nvim](https://github.com/GeorgeKiritsis/folio.nvim) - Edit Jupyter notebooks with Vim motions, and run cells on a Jupyter kernel.
 - [MarDSoul/sh-runner.nvim](https://github.com/MarDSoul/sh-runner.nvim) - Run code blocks from `.norg` and `.md` files via custom shell scripts.
+- [aekn/shout](https://github.com/aekn/shout) - An asynchronous shell command runner.
 <!--lint disable double-link -->
 [**⬆ back to top**](#contents)
 <!--lint enable double-link -->
