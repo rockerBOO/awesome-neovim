@@ -1477,6 +1477,7 @@ then it is not supported:
 - [gh-tui-tools/gh-review.nvim](https://github.com/gh-tui-tools/gh-review.nvim) - Review GitHub PRs.
 - [justinmk/guh.nvim](https://github.com/justinmk/guh.nvim) - View any GitHub object, including CI logs.
 - [mesirendon/nvim-ghrelease](https://github.com/mesirendon/nvim-ghrelease) - Create a new GitHub release based on current releases of the repo.
+- [dsoftwareinc/gh-actions-manager.nvim](https://github.com/dsoftwareinc/gh-actions-manager.nvim) - Browse GitHub Actions runs, jobs and logs in a float, opening failed runs on their first error.
 <!--lint disable double-link -->
 [**⬆ back to top**](#contents)
 <!--lint enable double-link -->
